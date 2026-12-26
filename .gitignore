@@ -1,0 +1,26 @@
+# dependencias y build
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# variables de entorno (nunca subas tus credenciales)
+.env
+.env.local
+.env.production
+.env.development
+
+# base de datos local
+data/*.sqlite
+data/*.sqlite-*
+data/*.db
+data/*.db-*
+
+# fotos subidas desde el panel
+data/uploads/
+
+# sistema
+.DS_Store
+Thumbs.db
+npm-debug.log*
